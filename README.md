@@ -1,41 +1,19 @@
-## Hi there 👋
+# Hi everyone
 
-I'm a software engineer driven by the pursuit of excellence in software design and architecture. My journey through code is fueled by curiosity, a love for problem-solving, and the constant desire to learn something new every day.
+Software engineer focused on backend systems, distributed architectures, and automated testing, with hands-on experience across C#/.NET, Java/Spring, and Python (FastAPI and Flask). Most of my recent work involves enterprise APIs, desktop tooling, and turning complex domain rules into code that holds up in production.
 
+Over the years, I have spent more time on trade-offs than on silver bullets: boundaries between services, data integrity, test reliability, and keeping systems understandable after the initial launch. Alongside my engineering work, I also conduct independent research in macroeconomic simulation and software testing, publishing open-source tooling and preprints on Zenodo.
 
-💻 **Technologies I work with:**
+## Stack and focus
+- **Backend and APIs:** C#/.NET, Java/Spring, Python (FastAPI, Flask).
+- **Architecture and modeling:** Clean Architecture, DDD, CQRS, event-driven flows, and SQL/relational data stores.
+- **Testing and quality:** Automated API and desktop testing, testability, and practical verification habits.
+- **Research and simulation:** Agent-based and stock-flow consistent macroeconomic modeling, reproducible data pipelines (Parquet/DuckDB), and local LLM workflows.
 
-C# & .NET – My go-to tools for building powerful, reliable applications with a focus on performance and scalability.
-Java & Spring – Exploring the elegance of Java and the flexibility of Spring to craft robust enterprise solutions.
-CQRS & DDD – Fascinated by the art of modeling complex domains and separating concerns for cleaner, maintainable architectures.
-TDD & BDD – I believe that well-tested code is at the heart of every great application, and I’m always striving to improve my approach to automated testing.
+## What I am reading and building
+- Deeper work on test effectiveness beyond surface coverage, including assertion quality and CI feedback.
+- Open-source macroeconomic simulation suites (`scenario-generator` and `economic-scenario`) with reproducible outputs and accompanying preprints on Zenodo.
+- Practical tooling for diagnostics, data pipelines, and reproducible experiments.
 
-
-🔍 **What drives me:**
-
-I’m always looking to deepen my understanding of architectural patterns that bring simplicity and clarity to complex systems.
-Clean Architecture is my blueprint for building systems that are both scalable and adaptable to change.
-I thrive on opportunities to blend domain-driven design (DDD) with practical development practices, creating software that truly reflects the business needs.
-
-
-🌱 **A lifelong learner:**
-
-I believe there’s always more to discover, whether it's mastering a new design pattern or improving my skills in test automation.
-Every new challenge is a chance to grow, and I approach each project with the humility of knowing that there’s always more to learn.
-
-
-💡 **What inspires me:**
-
-Collaborating with other developers who share a passion for crafting clean, efficient, and meaningful code.
-Contributing to open-source projects and the wider developer community, where I can give back and help others on their own journeys.
-
-
-📚 **Currently exploring:**
-
-Diving deeper into CQRS and understanding how it can unlock even greater flexibility in large systems.
-Continually refining my approach to TDD and BDD, embracing the mindset that testing drives better design.
-
-
-🤝 **Let’s collaborate:**
-
-I’m always open to new challenges, eager to connect with like-minded developers, and excited to contribute to innovative projects. Let’s learn and build something amazing together!
+## Contact
+Open to technical conversations, code reviews, and collaborative engineering or research work.
