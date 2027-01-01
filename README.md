@@ -1,4 +1,4 @@
-# José Sandro Mendes
+# Sandro Mendes
 
 Senior Software Engineer focused on backend systems, distributed architectures, automated testing, and cloud delivery, with hands-on experience across **C#/.NET**, **Java/Spring**, and **Python (FastAPI, Flask)**. Most of my work centers on enterprise APIs, desktop tooling, CI/CD reliability, and turning complex domain rules into maintainable production systems.
 
