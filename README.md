@@ -13,7 +13,9 @@ Over the years, I have focused on engineering trade-offs rather than silver bull
 
 ## 🛠️ What I'm Building & Exploring
 - 🧪 **Test Effectiveness Beyond Coverage:** Assertion-aware diagnostics, CI feedback loops, and empirical evaluation of test suites.
-- 📊 **Open Macroeconomic Suites:** Reproducible simulation projects (`scenario-generator` and `economic-scenario`) with datasets and Zenodo preprints.
+- 📊 **Open Macroeconomic Suites:** Reproducible simulation projects (`scenario-generator` and `economic-scenario`) with datasets, Windows orchestration, and Zenodo publications:
+  - 📄 [Preprint — Zenodo (24875166)](https://zenodo.org/records/24875166)
+  - 📦 [v0.1.0-alpha: ABM-SFC Pipeline & Windows Orchestration — Zenodo (24846832)](https://zenodo.org/records/24846832)
 - 🧰 **Developer & Diagnostic Tooling:** Desktop utilities, telemetry analyzers, and reproducible benchmark pipelines.
 
 ## 📫 Contact & Profiles
@@ -22,5 +24,3 @@ Over the years, I have focused on engineering trade-offs rather than silver bull
 - 🪪 **ORCID:** [0009-0009-0909-7391](https://orcid.org/0009-0009-0909-7391)
 
 Open to senior backend roles, architecture reviews, freelance engagements, and collaborative engineering or research work.
-
----
